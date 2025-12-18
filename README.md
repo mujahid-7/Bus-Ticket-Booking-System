@@ -61,5 +61,5 @@ npm start
 
 # 👨‍💻 Developer
 
-# Vedant Padave
+# Mujahid Bagwan
 Enthusiastic full-stack developer passionate about building real-world web applications.
